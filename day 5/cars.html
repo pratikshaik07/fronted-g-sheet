@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      .bluecar {
+        animation: bluecardesign 10s ease-in-out infinite alternate;
+      }
+      @keyframes bluecardesign {
+        0% {
+          transform: translate(0%);
+        }
+        100% {
+          transform: translate(200%, 70%);
+        }
+      }
+      downcar {
+        animation: downcarddesign 50s ease-in-out infinite alternate;
+      }
+
+      @keyframes downcarddesign {
+        0% {
+          transform: translate(0%);
+        }
+
+        100% {
+          transform: translate(200%, 70%);
+        }
+      }
+
+      .normalcar {
+        animation: normalcardesign 5s ease-in-out infinite auto;
+      }
+      @keyframes normalcardesign {
+        0% {
+          transform: translate(0%);
+        }
+        100% {
+          transform: translate(200%, 0%);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <img
+      src="https://static.vecteezy.com/system/resources/thumbnails/036/268/355/small/ai-generated-car-blue-car-suv-car-sport-utility-vehicle-blue-suv-car-blue-sport-utility-vehicle-suv-car-transparent-background-png.png"
+      alt=""
+      style="width: 20vw; height: 30vh"
+      class="bluecar"
+    />
+    <div>
+      <button onclick="normal()">normal</button>
+      <button onclick="down()">down</button>
+    </div>
+    <script>
+      let carimgelement = document.getElementById("carid");
+
+      function normal() {
+        carimgelement.classList.add("bluecar");
+        carimgelement.classList.remove("downcar");
+      }
+
+      function Down() {
+        carimgelement.classList.remove("bluecar");
+        carimgelement.classList.add("downcar");
+      }
+    </script>
+  </body>
+</html>

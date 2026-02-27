@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+</head>
+<body>
+  <script>let names = ["rahat","chethan","manoj","chethanaa","laxmi","prajwal","bhoom"]
+for(let i =0 ; i<names.length ; i++){  
+ console.log(names[i]);
+}
+
+
+
+
+for (let item of "vasu"){
+  console.log(item);
+}
+
+
+
+let obj ={
+  name:"Rahat",
+  location:"Belgum",
+  marks :[90,80,50,60] ,
+  collegedetails :{
+    puc:"belgum clg",
+    primary:"Delhi public school" ,
+    marks:{
+      maths:90,
+      phy:100
+    }
+  } 
+} 
+
+console.log(obj["marks"][0]) ;
+console.log(obj["collegedetails"]["marks"]["maths"])
+
+
+
+
+for (let key in obj){
+  console.log(obj[key]);
+}
+
+
+  </script>
+  
+</body>
+</html>

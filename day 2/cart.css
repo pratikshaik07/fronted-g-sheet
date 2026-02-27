@@ -1,0 +1,45 @@
+.main-heading {
+  background-color: pink;
+  width: 120px;
+  text-align: center;
+  padding: 20px;
+  border: 4pxsoild black;
+  border-radius: 30px;
+}
+.main-heading :hover{
+
+  box-shadow: 10px 10px 20px rgb(50, 19, 109);
+  /*box-shadow:x axis y axis blure colour;*/
+}
+.moblie-style {
+  height: 400
+  width: 100px;
+  border-radius: 20px;
+}
+.addtocart {
+  background-color: rgb(117, 74, 103);
+  border: none;
+  padding: 2px
+  margin-right: 60;
+  border-radius: 30;
+}
+
+.buynow {
+  background-color: rgb(25, 27, 146);
+  color: #fff;
+  border: none;
+  padding: 8px;
+  margin-right: 15px;
+  border-radius: 10px;
+}
+.buynow:hover {
+  background-color: transparent;
+  cursor: pointer;
+  border: 2px solid black;
+}
+.main-box {
+  display: flex;
+  flex-direction: row;
+  justify-content: center
+  gap: 20px;
+}
